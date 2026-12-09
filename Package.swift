@@ -3,8 +3,8 @@ import PackageDescription
 
 let unityFrameworkXCFramework = Target.binaryTarget(
   name: "UnityFramework",
-  url: "https://github.com/outletcity/ocm-map-spm/releases/download/3.45.0/UnityFramework.xcframework.zip",
-  checksum: "11020a9d60835fac0a270da8e1fe177676589d6a2f97e75c67f112781952dbdc"
+  url: "https://github.com/outletcity/ocm-map-spm/releases/download/3.45.1/UnityFramework.xcframework.zip",
+  checksum: "1c0a01d44a3e1705236f8ad8971c344fdb2673245e86320a00338f50530e1845"
 )
 
 let package = Package(
